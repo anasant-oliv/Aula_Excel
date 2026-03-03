@@ -1,2 +1,2 @@
 # Aula_Excel
-Esse repositório tem como objetivo ensinar sobre o controle financeiro da loja Aurora Moda, abordando o registro de receitas, despesas, vendas e estoque. Utilizando o Excel para organizar dados, calcular lucros e acompanhar resultados, auxiliando no planejamento e na boa gestão do negócio. 
+Esta aula tem como objetivo ensinar os três tipos de controle financeiro da loja Aurora Moda: preventivo, para evitar erros e prejuízos; concomitante, para acompanhar vendas e despesas durante o funcionamento; e corretivo, para corrigir falhas e melhorar os resultados, utilizando o Excel como ferramenta
